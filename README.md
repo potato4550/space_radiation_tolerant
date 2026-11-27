@@ -1,24 +1,9 @@
 # Radiation-Tolerant Machine Learning Framework
 
-**Author:** Rishab Nuguru
 
-**Original Copyright:** © 2025 Rishab Nuguru
-
-**Company:** Space-Labs-AI
-
-**License:** GNU Affero General Public License
-
-**Repository:** https://github.com/r0nlt/Space-Radiation-Tolerant
-
-**Author Page:** https://www.linkedin.com/rishabnuguru
-
-**Email:** spacelabsai@gmail.com
-
-**Version:** v1.0.2.5
 
 A C++ software framework for implementing machine learning models that can operate reliably in radiation environments, such as space. This framework is meant to extend fault tolerance to machine learning. RadML is a custom library focused to engineer systems resilient to radiation effects in Space Environments. Currently the framework explores embedded databases using VAE neural network alongside LMDB (Lightning Memory Mapped Database).
 
-> **📖 Complete Technical Documentation**: For the full mathematical foundations, code cross-references, and implementation details, see [`docs/RadML_Complete_Technical.pdf`](docs/RadML_Complete_Technical.pdf) — a comprehensive 65+ page technical manual covering quantum physics models, ECC algorithms, defense-in-depth architecture, and validation methodology.
 
 ## About Space-Radiation-Tolerant
 
